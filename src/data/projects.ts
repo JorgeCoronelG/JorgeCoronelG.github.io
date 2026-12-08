@@ -84,9 +84,9 @@ export interface FeaturedProject {
 export const featuredProject: FeaturedProject = {
   title: 'Velto',
   subtitle: 'Plataforma de administración de torneos de fútbol amateur',
-  status: 'En producción',
+  status: 'Desplegado',
   description:
-    'Plataforma para terminar con los "cachirules" en las ligas amateur. Desarrollé el panel web (Angular, Tailwind CSS), la API (Laravel, MySQL) y la infraestructura completa: servidor con Docker Compose, HTTPS con Caddy, dominio en Cloudflare, correos con Resend y un ambiente de pruebas separado. Cubre ligas, torneos, inscripciones, plantillas, calendario automático, liguillas, resultados y estadísticas, con pruebas unitarias y e2e. La app móvil en React Native, en desarrollo por otro integrante, consume la misma API. Hoy opera en piloto con una liga local.',
+    'Plataforma para terminar con los "cachirules" en las ligas amateur. Desarrollé el panel web (Angular, Tailwind CSS), la API (Laravel, MySQL) y la infraestructura completa: servidor Linux con Docker Compose, HTTPS con Caddy, dominio en Cloudflare, correos con Resend y un ambiente de pruebas separado. Cubre ligas, torneos, inscripciones, plantillas, calendario automático, liguillas, resultados y estadísticas, con pruebas unitarias y e2e. La app móvil en React Native, en desarrollo por otro integrante, consumirá la misma API. Está desplegada y lista para operar ligas.',
   note: 'Proyecto privado. Desarrollado con apoyo de Claude Code (código y servidor) y ChatGPT (diseño UI/UX).',
   tags: ['Angular', 'Laravel', 'MySQL', 'Tailwind CSS', 'Docker', 'Playwright'],
   imageAlt: 'Tabla de posiciones de Velto',
