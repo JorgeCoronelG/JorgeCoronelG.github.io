@@ -14,7 +14,7 @@ export const experience: Job[] = [
     location: 'Querétaro',
     period: '09/2026 – Actualidad',
     highlights: [
-      'Diseño y desarrollo de una plataforma de administración de torneos de fútbol amateur: panel web en Angular y API REST en Laravel, ya en producción con una liga piloto.',
+      'Diseño y desarrollo de una plataforma de administración de torneos de fútbol amateur: panel web en Angular y API REST en Laravel, desplegada y funcional.',
       'Despliegue con Docker Compose, HTTPS con Caddy, dominio en Cloudflare, staging y respaldos automáticos de la base de datos.',
       'CI/CD con GitHub Actions, pruebas unitarias y e2e con Playwright, análisis estático y refuerzo de seguridad del servidor.',
     ],
