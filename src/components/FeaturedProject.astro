@@ -29,5 +29,12 @@ const fullImage = project.image ? await getImage({ src: project.image, format: '
       {project.tags.map((t) => <li class="chip">{t}</li>)}
     </ul>
     <p class="mt-auto pt-6 text-sm text-muted">{project.note}</p>
+    {
+      project.link && (
+        <a href={project.link.href} class="link-ext mt-2 self-start text-sm" target="_blank" rel="noopener noreferrer">
+          {project.link.label}
+        </a>
+      )
+    }
   </div>
 </article>
